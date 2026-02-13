@@ -134,3 +134,4 @@ Uses Supabase Auth with email/password. Supports two roles:
 For issues or questions, please check:
 - Supabase documentation: https://supabase.com/docs
 - Next.js documentation: https://nextjs.org/docs
+"# krataisrp101168" 
